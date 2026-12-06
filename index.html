@@ -240,9 +240,21 @@
       -webkit-hyphens: none !important;
       word-spacing: -0.04em !important;
     }
-        /* Ajustes exclusivos para teléfonos celulares */
+         /* Ajustes exclusivos para teléfonos celulares */
     @media (max-width: 767px) {
-      /* 1. Arregla SOLO el título SOBRE NOSOTROS sin agrandar el texto blanco */
+      /* 1. Evita que se corte el logo superior del reproductor */
+      div[data-row-id="5374887"] {
+        padding-top: 15px !important;
+        overflow: visible !important;
+      }
+
+      /* 2. Altura exacta para que se vea el logo arriba y el contador abajo */
+      div[data-row-id="5374887"] iframe[title="Primera Stereo Radio Video Online"] {
+        height: 545px !important;
+        margin-top: 5px !important;
+      }
+
+      /* 3. Arregla SOLO el título SOBRE NOSOTROS */
       div[data-row-id="5374887"] h1,
       div[data-row-id="5374887"] h2,
       div[data-row-id="5374887"] .column-1-3 > div > div > span:first-child,
@@ -255,25 +267,23 @@
         line-height: 1.3 !important;
       }
 
-      /* 2. Mantiene las letras blancas en un tamaño cómodo de lectura en celular */
+      /* 4. Tamaño cómodo para las letras blancas en celular */
       div[data-row-id="5374887"] .column-1-3 p,
       div[data-row-id="5374887"] .column-1-3 b {
         font-size: 14px !important;
         line-height: 1.5 !important;
       }
 
-      /* 3. Quita los saltos <br> vacíos y reduce el alto del reproductor para eliminar el hueco negro */
+      /* 5. Quita los saltos <br> vacíos y acerca SOBRE NOSOTROS al contador */
       div[data-row-id="5374887"] .column-1-3 br {
         display: none !important;
-      }
-      div[data-row-id="5374887"] iframe[title="Primera Stereo Radio Video Online"] {
-        height: 490px !important; /* Si corta el contador, súbelo a 510px; si sobra negro, bájalo a 470px */
       }
       div[data-row-id="5374887"] .column-1-3 {
         margin-top: 10px !important;
         padding-top: 0 !important;
       }
     }
+
 
   </style>
 
